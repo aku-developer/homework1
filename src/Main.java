@@ -1,0 +1,52 @@
+//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
+// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
+void main() {
+    var dog = 8.0;
+    System.out.println(dog);
+    var cat=3.5;
+    System.out.println(cat);
+    var paper=763789.0;
+    System.out.println(paper);
+    dog=dog+4;
+    System.out.println(dog);
+    cat=cat+4;
+    System.out.println(cat);
+    paper=paper+4;
+    System.out.println(paper);
+    dog = dog - 3.5;
+    System.out.println(dog);
+    cat=cat-1.6;
+    System.out.println(cat);
+    paper=paper-7639;
+    System.out.println(paper);
+    var friend=19;
+    System.out.println(friend);
+    friend=friend+2;
+    System.out.println(friend);
+    friend=friend/7;
+    System.out.println(friend);
+    var frog=3.5;
+    System.out.println(frog);
+    frog=frog*10;
+    System.out.println(frog);
+    frog=frog/3.5;
+    System.out.println(frog);
+    var boxer1=78.2;
+    var boxer2=82.7;
+var boxersWeight=boxer1+boxer2;
+    System.out.println(boxersWeight);
+var weightDifference=boxer1-boxer2;
+    System.out.println(weightDifference);
+    var weightDifference2=boxer2-boxer1;
+    System.out.println(weightDifference2);
+var weightDifference3=boxer2%boxer1;
+    System.out.println(weightDifference3);
+    var totalHours=640;
+    var hoursPerWorker=8;
+    var totalWorkers=totalHours/hoursPerWorker;
+    System.out.println("Всего работников в комании-"+totalWorkers+" человек");
+    var totalWorkers2=totalWorkers+94;
+    System.out.println(totalWorkers2);
+    var hoursPerWorker2=640/totalWorkers2;
+    System.out.println("Если в компании работает "+totalWorkers2+" человек"+" ,то всего "+hoursPerWorker2+" часов может быть поделено между сотрудниками.");
+}
